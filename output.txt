@@ -1,0 +1,30 @@
+Rows: 36 missing raw cells: 0
+National counts: {'ped_total': 35221, 'cycle_total': 4560, 'combined': 39781}
+Weighted rate: 11.46%; median local rate: 7.74%
+        state  cycle_total  rate
+Uttar Pradesh         1316 38.81
+        Bihar          506 12.75
+   Tamil Nadu          407  8.17
+  West Bengal          307  9.50
+       Punjab          233 24.55
+Roll-up and pivot:
+        ped_total  cycle_total  combined
+group                                  
+State      34331         4494     38825
+UT           890           66       956
+Slice/dice: ['Assam', 'Bihar', 'Chhattisgarh', 'Goa', 'Jharkhand', 'Manipur', 'Odisha', 'Punjab', 'Tamil Nadu', 'Tripura', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal']
+Drill-down, Haryana: [{'ped_total': 1386, 'cycle_total': 79, 'combined': 1465}]
+Composition chi-square 19.60, df 1 p < 0.001
+State/UT rate ANOVA F 0.027, p 0.872
+Outlier counts: IQR 3 Z-score 1
+Quartile bin means: [2.3, 6.15, 9.34, 21.02]
+Pearson r (count pair): 0.554
+Training/test: 27 9
+Mean masked training MAE: 925.17
+Median masked training MAE: 820.28
+kNN masked training MAE: 141.22
+Regression masked training MAE: 66.72
+Holdout MAE 79.4; training-median baseline 1333.2
+PC1 variance share 0.973; cluster sizes [6, 8, 13]
+Supervised cut points: [ 312.5 1025.5 1697.5]
+Median Haar contrast: 380.1
